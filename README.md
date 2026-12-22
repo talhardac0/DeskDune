@@ -8,23 +8,33 @@ Mac için Dune temalı, etkileşimli canlı arka plan. Fareyle kumu açabilir, s
 
 <img src="gorseller/solucan.gif" width="100%" alt="Solucan kumdan çıkıyor">
 
-| | |
-|:---:|:---:|
-| ![Solucana binen Fremen](gorseller/binici.jpg) | ![Çağrılan solucan](gorseller/cagirma.jpg) |
-| Solucana binen Fremen | Çağrılan solucan |
-| ![Kuma saplanan çağırma aleti](gorseller/tetikleyici.jpg) | ![Farenin kumda bıraktığı iz](gorseller/kum-izi.jpg) |
-| Kuma saplanan çağırma aleti | Farenin kumda bıraktığı iz |
-| ![Tepedeki Fremen, yakından](gorseller/fremen.jpg) | ![Ay ışığında solucan](gorseller/gece-solucan.jpg) |
-| Tepedeki Fremen, yakından | Ay ışığında solucan |
+<table>
+<tr>
+<td width="50%" align="center"><img src="gorseller/binici.jpg" alt="Solucana binen Fremen"><br>Solucana binen Fremen</td>
+<td width="50%" align="center"><img src="gorseller/cagirma.jpg" alt="Çağrılan solucan"><br>Çağrılan solucan</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="gorseller/tetikleyici.jpg" alt="Kuma saplanan çağırma aleti"><br>Kuma saplanan çağırma aleti</td>
+<td width="50%" align="center"><img src="gorseller/kum-izi.jpg" alt="Farenin kumda bıraktığı iz"><br>Farenin kumda bıraktığı iz</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="gorseller/fremen.jpg" alt="Tepedeki Fremen, yakından"><br>Tepedeki Fremen, yakından</td>
+<td width="50%" align="center"><img src="gorseller/gece-solucan.jpg" alt="Ay ışığında solucan"><br>Ay ışığında solucan</td>
+</tr>
+</table>
 
 **Dört ışık**
 
-| | |
-|:---:|:---:|
-| ![Şafak](gorseller/safak.jpg) | ![Altın saat](gorseller/altin-saat.jpg) |
-| Şafak | Altın saat |
-| ![Alacakaranlık](gorseller/alacakaranlik.jpg) | ![Gece](gorseller/gece.jpg) |
-| Alacakaranlık | Gece |
+<table>
+<tr>
+<td width="50%" align="center"><img src="gorseller/safak.jpg" alt="Şafak"><br>Şafak</td>
+<td width="50%" align="center"><img src="gorseller/altin-saat.jpg" alt="Altın saat"><br>Altın saat</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="gorseller/alacakaranlik.jpg" alt="Alacakaranlık"><br>Alacakaranlık</td>
+<td width="50%" align="center"><img src="gorseller/gece.jpg" alt="Gece"><br>Gece</td>
+</tr>
+</table>
 
 <sub>Görüntüler uygulamanın kendi çizimidir. Fremen'in yakın planı tanıtım için çekildi; masaüstünde uzakta durur.</sub>
 
