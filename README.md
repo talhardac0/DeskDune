@@ -2,7 +2,7 @@
 
 Mac masaüstünün arkasında yaşayan, fareyle dokunabildiğin bir çöl. Kum, solucan ve gökyüzü gerçek zamanlı çizilir; hazır görsel, video ya da kütüphane kullanılmaz.
 
-**[⬇ Mac için indir (DeskDune.dmg)](https://github.com/talhardac0/DeskDune/releases/latest/download/DeskDune.dmg)** · [Nasıl kurulur?](#kurulum)
+**[⬇ Mac için indir (DeskDune.dmg)](https://github.com/talhardac0/DeskDune/releases/latest/download/DeskDune.dmg)** · [Nasıl kurulur?](#kurulum) · [Koddan kur](#koddan-kurma) · [Yapay zekâna kurdur](#yapay-zekâna-kurdur)
 
 *An interactive desert that lives behind your Mac desktop icons, drawn in real time with raw WebGL2. [English instructions below.](#english)*
 
@@ -35,7 +35,7 @@ macOS 14 veya üstü gerekir. Ücretsizdir, hesap istemez.
 
 3 ve 4. adımlar yalnız ilk açılışta gerekir. Kurulum bitince pencereyi kapatıp DeskDune diskini çıkarabilirsin.
 
-**Neden uyarı çıkıyor?** Apple'ın onay sistemi ücretli geliştirici üyeliği ister; bu proje ücretsiz olduğu için uygulama Apple onaylı değildir. Kaynak kodun tamamı burada: istersen inceleyip [kendin derleyebilirsin](#derleme). Uyarıyı aşma adımları Apple'ın [kendi sayfasında](https://support.apple.com/tr-tr/102445) da anlatılır.
+**Neden uyarı çıkıyor?** Apple'ın onay sistemi ücretli geliştirici üyeliği ister; bu proje ücretsiz olduğu için uygulama Apple onaylı değildir. Kaynak kodun tamamı burada: istersen inceleyip [kendin derleyebilirsin](#koddan-kurma). Uyarıyı aşma adımları Apple'ın [kendi sayfasında](https://support.apple.com/tr-tr/102445) da anlatılır.
 
 ### Kullanım
 
@@ -47,18 +47,45 @@ macOS 14 veya üstü gerekir. Ücretsizdir, hesap istemez.
 
 Menüden **DeskDune'dan Çık**'ı seç, sonra uygulamayı Uygulamalar klasöründen Çöp Sepeti'ne at. Duvar kâğıdın olduğu gibi kalır.
 
-## Derleme
+## Koddan kurma
 
-Hazır uygulamayı kullanacaksan bu bölüme gerek yok.
+Hazır uygulamayı indirmek yerine kodu alıp kendi Mac'inde derleyebilirsin. Bu yolda Apple uyarısı çıkmaz. macOS 14 veya üstü gerekir.
 
-macOS 14 veya üstü ve Xcode (ya da Komut Satırı Araçları) gerekir.
+1. Apple'ın ücretsiz komut satırı araçları yoksa kur (Xcode kuruluysa bu adımı geç):
 
-```bash
-./derle.sh
-open "cikti/DeskDune.app"
+   ```bash
+   xcode-select --install
+   ```
+
+2. Kodu indir ve derle:
+
+   ```bash
+   git clone https://github.com/talhardac0/DeskDune.git
+   cd DeskDune
+   ./derle.sh
+   ```
+
+3. Uygulamalar klasörüne kopyala ve aç:
+
+   ```bash
+   cp -R cikti/DeskDune.app /Applications/
+   open /Applications/DeskDune.app
+   ```
+
+Yalnız tarayıcıda denemek için `./derle.sh html` yeterlidir; `cikti/DeskDune.html` dosyasını WebGL2 destekleyen bir tarayıcıda aç. Kurulum dosyasını `./derle.sh dmg` üretir.
+
+## Yapay zekâna kurdur
+
+Terminalle uğraşmak istemiyorsan işi yapay zekâna bırak. Bilgisayarında komut çalıştırabilen bir araç gerekir: Claude Code, Codex ya da benzeri. Yalnız sohbet eden sürümler kurulumu kendisi yapamaz ama adımlarda sana yol gösterir.
+
+Şunu kopyalayıp yapıştır:
+
+```text
+https://github.com/talhardac0/DeskDune adresindeki DeskDune'u bu Mac'e kur.
+README'deki "Koddan kurma" adımlarını izle: kodu indir, önce derle.sh dosyasını ve kodu gözden geçir, sonra derle.
+Uygulamayı /Applications klasörüne kopyala ve aç. sudo kullanma, güvenlik ayarlarımı değiştirme.
+Eksik bir araç varsa kurmadan önce bana sor. Bitince nasıl kullanacağımı ve nasıl kaldıracağımı kısaca anlat.
 ```
-
-Yalnız tarayıcı sürümü için `./derle.sh html` yeterlidir; `cikti/DeskDune.html` dosyasını WebGL2 destekleyen bir tarayıcıda aç. Kurulum dosyasını `./derle.sh dmg` üretir.
 
 ## Dosyalar
 
@@ -88,7 +115,24 @@ DeskDune renders an interactive desert behind your desktop icons. Move the mouse
 
 There is no window: use the dune icon in the menu bar to change the light, summon the worm, pause or quit. The interface is in Turkish. To uninstall, quit from that menu and move the app to the Trash.
 
-**Build it yourself:** run `./derle.sh` (Xcode or Command Line Tools), then open `cikti/DeskDune.app`.
+**Build from source** (no Apple warning; needs Xcode or the free Command Line Tools: `xcode-select --install`)
+
+```bash
+git clone https://github.com/talhardac0/DeskDune.git
+cd DeskDune
+./derle.sh
+cp -R cikti/DeskDune.app /Applications/
+open /Applications/DeskDune.app
+```
+
+**Or let your AI install it.** Paste this into an assistant that can run commands on your Mac (Claude Code, Codex or similar):
+
+```text
+Install DeskDune from https://github.com/talhardac0/DeskDune on this Mac.
+Follow "Build from source" in the README: clone it, review derle.sh and the code first, then build.
+Copy the app to /Applications and open it. Do not use sudo or change my security settings.
+Ask me before installing any missing tool. When done, briefly tell me how to use and uninstall it.
+```
 
 ## Lisans ve not
 
