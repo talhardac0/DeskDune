@@ -6,11 +6,27 @@ Mac için Dune temalı, etkileşimli canlı arka plan. Fareyle kumu açabilir, s
 
 *A Dune-themed interactive live wallpaper for Mac, drawn in real time with raw WebGL2. [English instructions below.](#english)*
 
-![Kum tepeleri ve kumda bir solucan](gorseller/cagirma.jpg)
+<img src="gorseller/solucan.gif" width="100%" alt="Solucan kumdan çıkıyor">
 
-| Altın saat | Alacakaranlık | Gece |
-|---|---|---|
-| ![Altın saat](gorseller/altin-saat.jpg) | ![Alacakaranlık](gorseller/alacakaranlik.jpg) | ![Gece](gorseller/gece.jpg) |
+| | |
+|:---:|:---:|
+| ![Solucana binen Fremen](gorseller/binici.jpg) | ![Çağrılan solucan](gorseller/cagirma.jpg) |
+| Solucana binen Fremen | Çağrılan solucan |
+| ![Kuma saplanan çağırma aleti](gorseller/tetikleyici.jpg) | ![Farenin kumda bıraktığı iz](gorseller/kum-izi.jpg) |
+| Kuma saplanan çağırma aleti | Farenin kumda bıraktığı iz |
+| ![Tepedeki Fremen, yakından](gorseller/fremen.jpg) | ![Ay ışığında solucan](gorseller/gece-solucan.jpg) |
+| Tepedeki Fremen, yakından | Ay ışığında solucan |
+
+**Dört ışık**
+
+| | |
+|:---:|:---:|
+| ![Şafak](gorseller/safak.jpg) | ![Altın saat](gorseller/altin-saat.jpg) |
+| Şafak | Altın saat |
+| ![Alacakaranlık](gorseller/alacakaranlik.jpg) | ![Gece](gorseller/gece.jpg) |
+| Alacakaranlık | Gece |
+
+<sub>Görüntüler uygulamanın kendi çizimidir. Fremen'in yakın planı tanıtım için çekildi; masaüstünde uzakta durur.</sub>
 
 ## Neler var
 
