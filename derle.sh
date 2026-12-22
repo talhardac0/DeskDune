@@ -2,6 +2,7 @@
 # Sahneyi tek HTML dosyasında birleştirir ve Mac uygulamasını derler.
 #   ./derle.sh        -> cikti/DeskDune.html ve cikti/DeskDune.app
 #   ./derle.sh html   -> yalnız HTML
+#   ./derle.sh dmg    -> ayrıca kurulum dosyası cikti/DeskDune.dmg
 set -euo pipefail
 cd "$(dirname "$0")"
 C=cikti; mkdir -p "$C"
@@ -26,3 +27,11 @@ cp mac/Info.plist "$P/"; cp mac/simge.icns "$P/Resources/"; cp "$C/DeskDune.html
 codesign --force -s - "$T/DeskDune.app"
 rm -rf "$C/DeskDune.app"; mv "$T/DeskDune.app" "$C/"
 echo "$C/DeskDune.app"
+[ "${1:-}" = dmg ] || exit 0
+K="$T/kurulum"; mkdir "$K"
+ditto --noextattr --norsrc "$C/DeskDune.app" "$K/DeskDune.app"
+ln -s /Applications "$K/Applications"
+cp mac/dmg-duzen.bin "$K/.DS_Store" # penceredeki simge yerleri
+rm -f "$C/DeskDune.dmg"
+hdiutil create -quiet -volname DeskDune -srcfolder "$K" -fs APFS -format UDZO "$C/DeskDune.dmg"
+echo "$C/DeskDune.dmg"

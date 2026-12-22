@@ -2,7 +2,9 @@
 
 Mac masaüstünün arkasında yaşayan, fareyle dokunabildiğin bir çöl. Kum, solucan ve gökyüzü gerçek zamanlı çizilir; hazır görsel, video ya da kütüphane kullanılmaz.
 
-*An interactive desert that lives behind your Mac desktop icons, drawn in real time with raw WebGL2. [English summary below.](#english)*
+**[⬇ Mac için indir (DeskDune.dmg)](https://github.com/talhardac0/DeskDune/releases/latest/download/DeskDune.dmg)** · [Nasıl kurulur?](#kurulum)
+
+*An interactive desert that lives behind your Mac desktop icons, drawn in real time with raw WebGL2. [English instructions below.](#english)*
 
 ![Kum tepeleri ve kumda bir solucan](gorseller/cagirma.jpg)
 
@@ -19,7 +21,35 @@ Mac masaüstünün arkasında yaşayan, fareyle dokunabildiğin bir çöl. Kum, 
 - Pencereler masaüstünü kapatınca ve ekran kilitlenince kendini durdurur. Prizde saniyede 60 kareyi hedefler; pilde sakinken 30'a, Düşük Güç Modu'nda ve pil %20'ye inince daha da aza iner.
 - Duvar kâğıdını değiştirmez, ağa bağlanmaz. Özel izin istemez.
 
+## Kurulum
+
+macOS 14 veya üstü gerekir. Ücretsizdir, hesap istemez.
+
+1. **[DeskDune.dmg](https://github.com/talhardac0/DeskDune/releases/latest/download/DeskDune.dmg)** dosyasını indir ve çift tıkla.
+2. Açılan pencerede **DeskDune** simgesini yanındaki **Applications** (Uygulamalar) klasörüne sürükle.
+
+   <img src="gorseller/kurulum.png" width="420" alt="Kurulum penceresi: DeskDune simgesi ve Applications klasörü">
+
+3. Uygulamalar klasöründen **DeskDune**'u aç. macOS ilk seferde açmayıp bir uyarı gösterir. Uyarıyı kapat, uygulamayı Çöp Sepeti'ne taşıma.
+4. **Sistem Ayarları → Gizlilik ve Güvenlik** bölümünü aç, aşağı in ve DeskDune'un yanındaki **Yine de Aç** düğmesine tıkla. Çıkan soruda **Aç**'ı seç; Mac parolanı isteyebilir.
+
+3 ve 4. adımlar yalnız ilk açılışta gerekir. Kurulum bitince pencereyi kapatıp DeskDune diskini çıkarabilirsin.
+
+**Neden uyarı çıkıyor?** Apple'ın onay sistemi ücretli geliştirici üyeliği ister; bu proje ücretsiz olduğu için uygulama Apple onaylı değildir. Kaynak kodun tamamı burada: istersen inceleyip [kendin derleyebilirsin](#derleme). Uyarıyı aşma adımları Apple'ın [kendi sayfasında](https://support.apple.com/tr-tr/102445) da anlatılır.
+
+### Kullanım
+
+- DeskDune pencere açmaz: çöl masaüstünde belirir, ayarlar **menü çubuğundaki kum tepesi simgesindedir**.
+- Işığı değiştirmek, solucanı çağırmak, duraklatmak ve çıkmak için o simgeye tıkla.
+- Mac açılınca kendiliğinden başlasın istersen **Sistem Ayarları → Genel → Giriş Öğeleri**'ne ekle.
+
+### Kaldırma
+
+Menüden **DeskDune'dan Çık**'ı seç, sonra uygulamayı Uygulamalar klasöründen Çöp Sepeti'ne at. Duvar kâğıdın olduğu gibi kalır.
+
 ## Derleme
+
+Hazır uygulamayı kullanacaksan bu bölüme gerek yok.
 
 macOS 14 veya üstü ve Xcode (ya da Komut Satırı Araçları) gerekir.
 
@@ -28,9 +58,7 @@ macOS 14 veya üstü ve Xcode (ya da Komut Satırı Araçları) gerekir.
 open "cikti/DeskDune.app"
 ```
 
-Uygulama pencere açmaz; menü çubuğundaki kum tepesi simgesinden yönetilir. Yalnız tarayıcı sürümü için `./derle.sh html` yeterlidir; `cikti/DeskDune.html` dosyasını WebGL2 destekleyen bir tarayıcıda aç.
-
-Uygulama geliştirici kimliğiyle imzalı ve Apple onaylı değildir. İndirilen hazır bir kopyayı macOS ilk açılışta engelleyebilir; kendi derlediğin kopyada bu sorun olmaz.
+Yalnız tarayıcı sürümü için `./derle.sh html` yeterlidir; `cikti/DeskDune.html` dosyasını WebGL2 destekleyen bir tarayıcıda aç. Kurulum dosyasını `./derle.sh dmg` üretir.
 
 ## Dosyalar
 
@@ -40,7 +68,7 @@ Uygulama geliştirici kimliğiyle imzalı ve Apple onaylı değildir. İndirilen
 | `sahne/figur.js` | Tepedeki Fremen: hacim modeli, pelerinin kumaş fiziği, gölge |
 | `sahne/main.js` | Çizim motoru, olaylar, etkileşim |
 | `mac/main.swift` | Masaüstü penceresi, menü çubuğu, güç tasarrufu |
-| `derle.sh` | Tek dosyalık HTML'i ve uygulamayı üretir |
+| `derle.sh` | Tek dosyalık HTML'i, uygulamayı ve kurulum dosyasını üretir |
 
 ## Bilinen sınırlar
 
@@ -49,7 +77,18 @@ Uygulama geliştirici kimliğiyle imzalı ve Apple onaylı değildir. İndirilen
 
 ## English
 
-DeskDune renders an interactive desert behind your desktop icons. Move the mouse over the empty desktop to carve the sand; drag the thumper from the bottom-right corner onto the sand and click it to summon the worm. Everything is generated in real time with WebGL2, with no libraries or image assets. It needs no special permissions, and your wallpaper is never touched. Build with `./derle.sh` (macOS 14+, Xcode or Command Line Tools), then open `cikti/DeskDune.app`. The interface is in Turkish.
+DeskDune renders an interactive desert behind your desktop icons. Move the mouse over the empty desktop to carve the sand; drag the thumper from the bottom-right corner onto the sand and click it to summon the worm. Everything is generated in real time with WebGL2, with no libraries or image assets. It needs no special permissions, and your wallpaper is never touched.
+
+**Install (macOS 14+)**
+
+1. Download **[DeskDune.dmg](https://github.com/talhardac0/DeskDune/releases/latest/download/DeskDune.dmg)** and open it.
+2. Drag **DeskDune** onto the **Applications** folder.
+3. Open DeskDune from Applications. macOS blocks it the first time because the app is not notarized by Apple; dismiss the warning without moving the app to the Trash.
+4. Go to **System Settings → Privacy & Security**, scroll down, click **Open Anyway**, then **Open**. This is needed only once ([Apple's instructions](https://support.apple.com/en-us/102445)).
+
+There is no window: use the dune icon in the menu bar to change the light, summon the worm, pause or quit. The interface is in Turkish. To uninstall, quit from that menu and move the app to the Trash.
+
+**Build it yourself:** run `./derle.sh` (Xcode or Command Line Tools), then open `cikti/DeskDune.app`.
 
 ## Lisans ve not
 
