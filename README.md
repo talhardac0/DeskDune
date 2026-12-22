@@ -1,10 +1,10 @@
 # DeskDune
 
-Mac masaüstünün arkasında yaşayan, fareyle dokunabildiğin bir çöl. Kum, solucan ve gökyüzü gerçek zamanlı çizilir; hazır görsel, video ya da kütüphane kullanılmaz.
+Mac için Dune temalı, etkileşimli canlı arka plan. Fareyle kumu açabilir, solucanı çağırabilirsin. Kum, solucan ve gökyüzü gerçek zamanlı çizilir; hazır görsel, video ya da kütüphane kullanılmaz.
 
 **[⬇ Mac için indir (DeskDune.dmg)](https://github.com/talhardac0/DeskDune/releases/latest/download/DeskDune.dmg)** · [Nasıl kurulur?](#kurulum) · [Koddan kur](#koddan-kurma) · [Yapay zekâna kurdur](#yapay-zekâna-kurdur)
 
-*An interactive desert that lives behind your Mac desktop icons, drawn in real time with raw WebGL2. [English instructions below.](#english)*
+*A Dune-themed interactive live wallpaper for Mac, drawn in real time with raw WebGL2. [English instructions below.](#english)*
 
 ![Kum tepeleri ve kumda bir solucan](gorseller/cagirma.jpg)
 
@@ -104,7 +104,7 @@ Eksik bir araç varsa kurmadan önce bana sor. Bitince nasıl kullanacağımı v
 
 ## English
 
-DeskDune renders an interactive desert behind your desktop icons. Move the mouse over the empty desktop to carve the sand; drag the thumper from the bottom-right corner onto the sand and click it to summon the worm. Everything is generated in real time with WebGL2, with no libraries or image assets. It needs no special permissions, and your wallpaper is never touched.
+DeskDune is a Dune-themed interactive live wallpaper that runs behind your desktop icons. Move the mouse over the empty desktop to carve the sand; drag the thumper from the bottom-right corner onto the sand and click it to summon the worm. Everything is generated in real time with WebGL2, with no libraries or image assets. It needs no special permissions, and your wallpaper is never touched.
 
 **Install (macOS 14+)**
 
